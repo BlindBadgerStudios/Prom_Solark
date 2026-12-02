@@ -472,7 +472,7 @@ def test_run_loop_keeps_last_known_snapshot_and_redacts_errors():
 def test_version_matches_package_metadata():
     pyproject = (Path(__file__).resolve().parents[1] / "pyproject.toml").read_text()
     assert f'version = "{__version__}"' in pyproject
-    assert __version__ == "0.3.2"
+    assert __version__ == "0.3.3"
 
 
 def _call(app, path, query="", method="GET"):
