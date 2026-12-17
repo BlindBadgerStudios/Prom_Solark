@@ -1,5 +1,8 @@
 # Prom_Solark
 
+> [!WARNING]
+> **This project has been abandoned.** It should still work, but development has stopped because the primary author no longer uses it, having migrated to Solar Assistant.
+
 Prometheus exporter for near real-time Sol-Ark solar telemetry using the PySolark client.
 
 The exporter is intentionally focused on Prometheus-friendly current state rather than historical reporting. It polls Sol-Ark through PySolark, converts the most recent available plant, flow, and device status data into scrapeable gauges, and exposes them over HTTP for Prometheus.
